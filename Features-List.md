@@ -4,32 +4,34 @@
 * Users can create an account
 * Users can log in and log out
 * Make certain features only usable to logged in users
-* Logged in users are redirected to their tasks/lists or profile page*
+* Logged in users are redirected to their home photo feed*
 * Logged out users are redirected to home page
 
-## 2. Create Lists
-* User can create lists which store tasks (assigned to the user)
-* User can edit lists
-* Displays how many tasks are in a list
-* User can delete lists
-* Create contact list
+## 2. Create Posts
+* User can create posts with captions
+* User can edit captions
+* Displays how many likes are on a post
+* User can delete posts
 
-## 3. Create Tasks
-* User can create, edit, and delete tasks
-* User can retrieve all tasks and filter tasks based on different requirements (due date, contacts, complete/incomplete)
-* Tasks can have a completed/non completed marker as well as a due date
+## 3. Create Likes
+* User can create, and delete likes
+* Users can view how many likes a post has
 
 ## 4. Create Comments
-* User can create, edit, and delete comments on specific tasks
-* Users can see comments from other users on shared tasks
+* User can create, edit, and delete comments on specific posts
+* Users can see comments from other users on all posts
 
-## 5. Search
-* User can search for specific tasks/lists/other users
+## 5. Create Follows/Photo-Feed
+* User can follow, and unfollow other users
+* Photo feed will display posts from followed users
+* Photo feed will display all posts if user does not follow anyone
+* Users can view other user's followers and following
 
 # BONUS
 
-## 6. Smart Lists
-* Organizes tasks into a list based on search parameters
+## 6. Direct Messaging
+* Users can message other users
 
-## 7. Subtasks
-* For some reason you can make tasks of tasks
+## 7. Hashtags
+* Allow user to search posts by hashtag
+* Users can group post to a specific hashtag
