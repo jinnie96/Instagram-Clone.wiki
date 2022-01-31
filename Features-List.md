@@ -11,7 +11,7 @@
 * User can create posts with captions
 * User can edit captions
 * Displays how many likes are on a post
-* User can delete posts
+* User can delete posts and captions
 
 ## 3. Create Likes
 * User can create, and delete likes
