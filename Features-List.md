@@ -1,38 +1,35 @@
-## 1. New account creation, log in, log out, and guest/demo login
-• Users can sign up, log in, and log out.
+# MVP List
 
-• Users can use a demo log in to try the site.
+## 1. New Account creation, log in, log out
+* Users can create an account
+* Users can log in and log out
+* Make certain features only usable to logged in users
+* Logged in users are redirected to their tasks/lists or profile page*
+* Logged out users are redirected to home page
 
-• Users can't use certain features without logging in (uploading an image, liking another user's images, following another user).
+## 2. Create Lists
+* User can create lists which store tasks (assigned to the user)
+* User can edit lists
+* Displays how many tasks are in a list
+* User can delete lists
+* Create contact list
 
-• Logged in users are directed to the homepage with a message that they have successfully logged in.
+## 3. Create Tasks
+* User can create, edit, and delete tasks
+* User can retrieve all tasks and filter tasks based on different requirements (due date, contacts, complete/incomplete)
+* Tasks can have a completed/non completed marker as well as a due date
 
-• Logged out users are directed to the homepage, where they will be displayed a group of pre-set images that change every few seconds.
+## 4. Create Comments
+* User can create, edit, and delete comments on specific tasks
+* Users can see comments from other users on shared tasks
 
-## 2. Images
-• Logged in users can upload images.
+## 5. Search
+* User can search for specific tasks/lists/other users
 
-• Logged in users can view, edit and delete their own images.
+# BONUS
 
-• All users can view images posted by other users.
+## 6. Smart Lists
+* Organizes tasks into a list based on search parameters
 
-## 3. Comments
-• Logged in users can post comments on stories, including their own.
-
-• Logged in users can edit and delete their own comments.
-
-• All users can view comments on all images.
-
-## 4. Likes
-• Logged in users can like images.
-
-• Logged in users can remove their likes from stories.
-
-• All users can see how many likes an image has.
-
-## 5. Follows
-• Logged in users can follow other users.
-
-• Logged in users can unfollow other users they followed.
-
-• Logged in users can view other user's follows.
+## 7. Subtasks
+* For some reason you can make tasks of tasks
