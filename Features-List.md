@@ -4,7 +4,7 @@
 * Users can create an account
 * Users can log in and log out
 * Make certain features only usable to logged in users
-* Logged in users are redirected to their home photo feed*
+* Logged in users are redirected to their home photo feed
 * Logged out users are redirected to home page
 
 ## 2. Create Posts
