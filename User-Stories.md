@@ -1,13 +1,13 @@
 # 1. Posts
 ### Create
-### As a user, I can upload an image with a caption.
+#### As a user, I can upload an image with a caption.
 Acceptance Criteria:
 > * Only accessible to users that are logged in.
 > * Creation of post requires an image.
 > * Upon successful creation, user will be redirected to the photo feed.
 
 ### Read
-### As a logged in user, I can see a list of 10+ posts on the home page.
+#### As a logged in user, I can see a list of 10+ posts on the home page.
 Acceptance Criteria:
 > * There should be a nav link to the home page which displays posts.
 > * The list of posts should be easy to read and easy differentiate from each other.
@@ -16,7 +16,7 @@ Acceptance Criteria:
 > * When user clicks on a post, a modal will pop up showing the posts's comments and likes.
 
 ### Update
-### As an owner of a post, I should be able to edit any post that belongs to me.
+#### As an owner of a post, I should be able to edit any post that belongs to me.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Only the owner of a post should be able to edit a post.
@@ -24,8 +24,8 @@ Acceptance Criteria:
 > * On successful post update, user should be redirected to that user's profile page.
 > * Once the post's caption is edited, all users should be able to see that the caption has been edited.
 
-## Delete
-### As an owner of a post, I should be able to delete any posts that belong to me.
+### Delete
+#### As an owner of a post, I should be able to delete any posts that belong to me.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Only the owner of a product should be able to delete a product.
