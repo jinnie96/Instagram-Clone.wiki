@@ -5,6 +5,7 @@ Acceptance Criteria:
 > * Only accessible to users that are logged in.
 > * Creation of post requires an image.
 > * Upon successful creation, user will be redirected to the photo feed.
+
 ### Read
 #### As a logged in user, I can see a list of 10+ posts on the home page.
 Acceptance Criteria:
@@ -13,6 +14,7 @@ Acceptance Criteria:
 > * Each post will display amount of likes and comments on each post.
 > * When user is scrolling on the photo feed, the user will see most recent comments and amount of likes on each post.
 > * When user clicks on a post, a modal will pop up showing the posts's comments and likes.
+
 ### Update
 #### As an owner of a post, I should be able to edit any post that belongs to me.
 Acceptance Criteria:
