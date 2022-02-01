@@ -35,14 +35,14 @@ Acceptance Criteria:
 
 
 # 2. Likes
-## Create
-### As a logged in user, I should be able to like posts.
+### Create
+#### As a logged in user, I should be able to like posts.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Users can only like posts once
 
-## Delete
-### As a logged in user, I should be able to unlike posts.
+### Delete
+#### As a logged in user, I should be able to unlike posts.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Users can only unlike posts that they have liked.
@@ -50,26 +50,26 @@ Acceptance Criteria:
 
 
 # 3. Comments
-## Create
-### As a logged in user, I should be able to leave a comment on a post.
+### Create
+#### As a logged in user, I should be able to leave a comment on a post.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * After submitting, comment should be appended to post comment list.
 
-## Read
-### As a user, I should be able to see all comments on posts.
+### Read
+#### As a user, I should be able to see all comments on posts.
 Acceptance Criteria:
 > * Display all comments in order of date posted.
 
-## Update
-### As a commenter on a post, I should be able to edit my comment.
+### Update
+#### As a commenter on a post, I should be able to edit my comment.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Only the writer of the comment should see the edit button on their comment.
 > * Once a comment is edited, all users should be able to see that the comment has been edited.
 
-## Delete
-### As a commenter on a post, I should be able to delete my comment.
+### Delete
+#### As a commenter on a post, I should be able to delete my comment.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Only the writer of the comment should see the delete button on their comment.
@@ -77,21 +77,21 @@ Acceptance Criteria:
 
 
 # 4. Follows/Photo Feed
-## Create
-### As a user, I should be add users my followers and following list.
+### Create
+#### As a user, I should be add users my followers and following list.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * User can follow other users.
 
-## Read
-### As a user, I should be able to see my followers and following list.
+### Read
+#### As a user, I should be able to see my followers and following list.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Photo feed will only show posts from users that the logged in user is following.
 > * On the user's profile page, all logged in users can see who that user's following and follower's list.
 
-## Delete
-### As a user, I should be remove users my followers and following list.
+### Delete
+#### As a user, I should be remove users my followers and following list.
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * User can unfollow other users.
