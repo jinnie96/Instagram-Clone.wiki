@@ -1,4 +1,4 @@
-# Posts
+# 1. Posts
 ## Create
 ### As a user, I can upload an image with a caption.
 Acceptance Criteria:
@@ -34,7 +34,7 @@ Acceptance Criteria:
 
 
 
-# Likes
+# 2. Likes
 ## Create
 ### As a logged in user, I should be able to like posts.
 Acceptance Criteria:
@@ -49,7 +49,7 @@ Acceptance Criteria:
 
 
 
-# Comments
+# 3. Comments
 ## Create
 ### As a logged in user, I should be able to leave a comment on a post.
 Acceptance Criteria:
@@ -76,7 +76,7 @@ Acceptance Criteria:
 
 
 
-# Follows/Photo Feed
+# 4. Follows/Photo Feed
 ## Create
 ### As a user, I should be add users my followers and following list.
 Acceptance Criteria:
