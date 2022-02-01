@@ -62,9 +62,18 @@ Acceptance Criteria:
 > * Only the writer of the comment should see the delete button on their comment.
 ## Follows/Photo Feed
 ### Read
-#### As a user searching for a particular extension, I should be able to navigate to a page that shows extensions that may match my search terms so I don't have to remember the exact name or url of an extension.
+#### As a user, I should be able to see my followers and following list.
 Acceptance Criteria:
-> * Using the search feature I should be able to search for users or extensions.
-> * The search feature should not show false results or duplicates.
-> * The search feature will be available regardless of login status.
-> * The search will display only the first 20 search results.
+> * Only available to users who are logged in.
+> * Photo feed will only show posts from users that the logged in user is following.
+> * On the user's profile page, all logged in users can see who that user's following and follower's list.
+### Create
+#### As a user, I should be add users my followers and following list.
+Acceptance Criteria:
+> * Only available to users who are logged in.
+> * User can follow other users.
+### Delete
+#### As a user, I should be remove users my followers and following list.
+Acceptance Criteria:
+> * Only available to users who are logged in.
+> * User can unfollow other users.
