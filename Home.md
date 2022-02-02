@@ -1,4 +1,4 @@
-#Welcome to the Instagram-Clone wiki!
+# Welcome to the Instagram-Clone wiki!
 
 This project is a semi-clone of the web-application version of [Instagram](https://www.instagram.com/).
 
