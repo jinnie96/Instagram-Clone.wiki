@@ -59,7 +59,7 @@
 
 * `userId` references `Users` table
 
-### `follows`
+### `Follows`
 
 | column name   | data type | details                   |
 | ---           | ---       | ---                       |
