@@ -29,8 +29,8 @@ This web app uses the following API routes to both dynamically update and redire
 
 ## Comments
 * A logged in user may view, add, edit, and delete a comment without causing a refresh/redirect.
-  * `GET /posts/:postId`
-  * `POST /posts/:postId`
+  * `GET /posts/:postId/comments`
+  * `POST /posts/:postId/comments`
   * `PUT /posts/:postId/comments/:commentId`
   * `DELETE /posts/:postId/comments/:commentId`
 
