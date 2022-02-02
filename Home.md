@@ -13,3 +13,6 @@ Schema of the PostgreSQL database
 
 ## [API Documentation](https://github.com/jinnie96/Instagram-Clone/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+
+## [Frontend Routes](https://github.com/jinnie96/Instagram-Clone/wiki/Frontend-Routes)
+Routes that return a HTML page that users can interact with
