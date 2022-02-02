@@ -5,8 +5,8 @@ This project is a semi-clone of the web-application version of [Instagram](https
 ## [Feature List](https://github.com/jinnie96/Instagram-Clone/wiki/Features-List)
 List of features needed for the minimum viable product (MVP)
 
-## [User Stories + Acceptance Criteria](https://github.com/jinnie96/Instagram-Clone/wiki/User-Stories)
-List of user stories for each feature + their respective acceptance criteria
+## [User Stories](https://github.com/jinnie96/Instagram-Clone/wiki/User-Stories)
+List of user stories for each feature
 
 ## [Database Schema](https://github.com/jinnie96/Instagram-Clone/wiki/Database-Schema)
 Schema of the PostgreSQL database
