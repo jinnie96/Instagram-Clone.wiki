@@ -36,9 +36,8 @@ This web app uses the following API routes to both dynamically update and redire
 
 ## Likes
 * A logged in user may view and delete a like on posts that belong to them or were created by them without causing a refresh/redirect.
-  * `GET /posts/:postId`
-  * `POST /posts/:postId`
-  * `PUT /posts/:postId/likes/:likeId`
+  * `GET /posts/:postId/likes`
+  * `POST /posts/:postId/likes`
   * `DELETE /posts/:postId/likes/:likeId`
 
 ## Follows
