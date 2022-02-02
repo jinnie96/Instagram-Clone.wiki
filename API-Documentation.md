@@ -16,14 +16,11 @@ This web app uses the following API routes to both dynamically update and redire
   * `DELETE /:username/followers`
   * `GET /:username/following` (user following)
   * `DELETE /:username/following`
-  * `GET /posts/:postId` (post modal)
-  * `PUT /posts/:postId`
-  * `DELETE /posts/:postId`
 
 ## Posts
 * A logged in user can view, add, edit, and delete a post that belongs to or were created by them.
-  * `GET /posts`
-  * `POST /posts`
+  * `GET /:userId/posts`(Photo Feed)
+  * `POST /posts/create` (Create post modal)
   * `PUT /posts/:postId`
   * `DELETE /posts/:postId`
 
@@ -42,6 +39,4 @@ This web app uses the following API routes to both dynamically update and redire
 
 ## Follows
 * A logged in user may view, add, and delete user following without causing a refresh/redirect.
-  * `GET /following`
   * `POST /following`
-  * `DELETE /following/:id`
