@@ -6,4 +6,6 @@
 
 ## Footer
 
-## Main Page Post
+## Main Page Post Container
+
+## Individual Post Component
