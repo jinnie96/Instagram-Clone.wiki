@@ -12,11 +12,27 @@
 
 * Footer
 
+## User Profiles
+
+* Profile Card
+
+* User Posts Container
+
+* Individual User Post Card
+
 ## Posts
 
-* Main Page Post Container
+* Home Feed All Posts Container
 
 * Individual Post Component
+
+## Modals
+
+* Create Post Modal
+
+* Individual Post Details Modal
+
+* Follower/Following Modals
 
 
 ## Errors
