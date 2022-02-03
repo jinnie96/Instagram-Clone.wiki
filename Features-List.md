@@ -35,3 +35,6 @@
 ## 7. Hashtags
 * Allow user to search posts by hashtag
 * Users can group post to a specific hashtag
+
+## 8. Search Bar
+* Allow users to search for users and posts
