@@ -18,17 +18,17 @@ Users will be presented a sign up form.
 
 ## Profile Page
 
-If a user is logged in they will be directed to the profile page of the user that they clicked on.
+If a user is logged in they will be redirected to the profile page of the user that they clicked on.
 
   * `GET /:username`
 
-If a user is not logged in they will still be able to view the profile page of that user, but after 30 seconds a modal prompting them to login or signup will appear.
+If a user is not logged in they will still be able to view the profile page of a user, but after 30 seconds a modal prompting them to login or signup will appear.
 
   * `GET /:username`
 
 ## Posts
 
-If a user clicks on a specific post they will be redirected to the posts page. They will also be able to view the comments and users who liked that post.
+If a user clicks on a specific post they will be redirected to the post's modal. They will also be able to view the comments and users who liked that post.
 
   * `GET /:username/:postId`
 
