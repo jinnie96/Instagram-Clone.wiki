@@ -32,14 +32,14 @@ If a user clicks on a specific post they will be redirected to the post's modal.
 
   * `GET /:username/:postId`
 
-A logged in user will be able to create new posts
+If a user is logged in they will be able to create new posts.
 
   * `GET /create/select`
   * `GET /create/details`
 
 ## Followers and Following 
 
-When a user clicks on the link to view their followers and who they follow, a modal will appear showing the usernames of followed accounts and that users followers.
+When a user clicks on the link to view their followers and who they follow, respective modals will appear showing the usernames of accounts that follow the user, and usernames of accounts followed by the user.
 
   * `GET /:username/followers`
   * `GET /:username/following`
