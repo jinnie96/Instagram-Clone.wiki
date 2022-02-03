@@ -1,11 +1,24 @@
-## Signup
+## Splash Pages
 
-## Login Splash Page
+### Signup
 
-## Navbar
+### Login Splash Page
 
-## Footer
+### Home Page
 
-## Main Page Post Container
+## Constants
 
-## Individual Post Component
+### Navbar
+
+### Footer
+
+## Posts
+
+### Main Page Post Container
+
+### Individual Post Component
+
+
+## Errors
+
+### 404 Page
