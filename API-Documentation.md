@@ -29,7 +29,7 @@ This web app uses the following API routes to both dynamically update and redire
   * `GET /comments/:postId`
   * `POST /comments/:postId`
   * `PUT /comments/:commentId`
-  * `DELETE /comments/:postId/comments/:commentId`
+  * `DELETE /comments/:commentId`
 
 ## Likes
 * A logged in user may view and delete a like on posts that belong to them or were created by them without causing a refresh/redirect.
