@@ -34,7 +34,8 @@ If a user clicks on a specific post they will be redirected to the posts page. T
 
 A logged in user will be able to create new posts
 
-  * `GET /create`
+  * `GET /create/select`
+  * `GET /create/details`
 
 ## Followers and Following 
 
