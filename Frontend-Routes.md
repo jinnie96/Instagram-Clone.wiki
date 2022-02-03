@@ -1,1 +1,40 @@
-# User-facing Routes
+# User-facing routes
+
+## Splash Page
+
+If a user visits the site and is not logged in, they will be presented with a page that shows a login form and link to sign up page.
+
+  * `GET /`
+
+If a user visits the site and is logged in, they will be redirected to the photo feed homepage. 
+
+  * `GET /`
+
+## Sign Up
+
+Users will be presented a sign up form.
+
+  * `GET /signup`
+
+## Profile Page
+
+If a user is logged in they will be directed to the profile page of the user that they clicked on.
+
+  * `GET /:username`
+
+If a user is not logged in they will still be able to view the profile page of that user, but after 30 seconds a modal prompting them to login or signup will appear.
+
+  * `GET /:username`
+
+## Posts
+
+If a user clicks on a specific post they will be redirected to the posts page. They will also be able to view the comments and users who liked that post.
+
+  * `GET /:username/:postId`
+
+## Followers and Following 
+
+When a user clicks on the link to view their followers and who they follow, a modal will appear showing the usernames of followed accounts and that users followers.
+
+  * `GET /:username/followers`
+  * `GET /:username/following`
