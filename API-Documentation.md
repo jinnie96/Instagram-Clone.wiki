@@ -3,11 +3,11 @@ This web app uses the following API routes to both dynamically update and redire
 
 ## Session
 * A user can sign up, log in, and log out.
-  * `GET /signup`
-  * `POST /signup`
-  * `GET /login`
-  * `POST /login`
-  * `POST /logout`
+  * `GET session/signup`
+  * `POST session/signup`
+  * `GET session/login`
+  * `POST session/login`
+  * `POST session/logout`
 
 ## Users
 * A logged in user can view their profile page, which displays their user bio and all of the user's posts. The user bio displays username, name, bio, total post count, follower count, and following count without causing a refresh/redirect.
