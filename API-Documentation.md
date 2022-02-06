@@ -39,5 +39,6 @@ This web app uses the following API routes to both dynamically update and redire
 
 ## Follows
 * A logged in user may view, add, and delete user following without causing a refresh/redirect.
-  * `POST /following`
-  * `GET /following/:username/:targetid` 
+  * `GET /following/:username` 
+  * `POST /following/:username/:targetid`
+  * `DELETE /following/:username/:targetid`
